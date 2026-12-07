@@ -1,9 +1,10 @@
 import Lenis from "lenis";
 import "lenis/dist/lenis.css";
 import "./style.css";
+import "./scrollbar.css";
 
 const lenis = new Lenis({
-  autoRaf: true, // Lenis runs its own requestAnimationFrame loop
+  autoRaf: true,
   lerp: 0.15,
   smoothWheel: true,
   anchors: true,

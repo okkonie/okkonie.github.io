@@ -1,61 +1,19 @@
 * {
   margin: 0;
-  padding: 12px;
   box-sizing: border-box;
   background-color: #060606;
   font-family: monospace;
 }
 
-html {
-  scroll-behavior: auto;
-}
-
-/* --- Custom scrollbar: black track, white thumb, small --- */
-
-@supports not selector(::-webkit-scrollbar) {
-  html {
-    scrollbar-width: thin;
-    scrollbar-color: #ffffff #000000;
-  }
-}
-@supports selector(::-webkit-scrollbar) {
-  ::-webkit-scrollbar {
-    width: 6px;
-    height: 6px;
-  }
-  ::-webkit-scrollbar-track {
-    background: #000000;
-  }
-  ::-webkit-scrollbar-thumb {
-    background: #ffffff;
-    border-radius: 3px;
-  }
-  ::-webkit-scrollbar-thumb:hover {
-    background: #cccccc;
-  }
-  ::-webkit-scrollbar-thumb:active {
-    background: #999999;
-  }
-  ::-webkit-scrollbar-corner {
-    background: #000000;
-  }
-  ::-webkit-scrollbar-button {
-    display: none;
-  }
+::selection {
+  background: white;
+  color: black;
+  text-shadow: none;
 }
 
 body {
-  font-family: "Space Mono", monospace; /* was Arial — killed the loaded font */
+  font-family: "Space Mono", monospace;
   color: white;
-}
-
-.container {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 12px;
-}
-
-.grid-item {
-  text-align: center;
-  border: 1px #fff solid;
+  min-height: 100dvh;
+  padding: 12px;
 }

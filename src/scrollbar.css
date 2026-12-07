@@ -1,0 +1,37 @@
+html {
+  scroll-behavior: auto;
+}
+
+/* --- Custom scrollbar: black track, white thumb, small --- */
+
+@supports not selector(::-webkit-scrollbar) {
+  html {
+    scrollbar-width: thin;
+    scrollbar-color: #ffffff #000000;
+  }
+}
+@supports selector(::-webkit-scrollbar) {
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #000000;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #ffffff;
+    border-radius: 3px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #cccccc;
+  }
+  ::-webkit-scrollbar-thumb:active {
+    background: #999999;
+  }
+  ::-webkit-scrollbar-corner {
+    background: #000000;
+  }
+  ::-webkit-scrollbar-button {
+    display: none;
+  }
+}
